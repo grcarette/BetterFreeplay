@@ -1,10 +1,9 @@
 # BetterFreeplay
 
-A quality-of-life overhaul for Ultimate Chicken Horse's Freeplay mode. Designed to make creative building and practice sessions smoother, especially in multiplayer.
-
+A quality-of-life overhaul for Ultimate Chicken Horse's Freeplay mode. Designed to make practice sessions smoother.
 ## Key Features
 
-* **Moveable Spawn Point:** Set a custom respawn point anywhere in the level. Perfect for practicing specific parkour sections!
+* **Moveable Spawn Point:** Set a custom respawn point anywhere in the level.
     * **Press [P]**: Set spawn to your current location.
     * **Press [O]**: Reset spawn back to the start platform.
 * **Independent Building:** Continue playing without interruption when other players enter build mode.
