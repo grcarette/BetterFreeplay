@@ -24,4 +24,6 @@ After running the game once, a config file will be generated in `BepInEx/config/
 
 ## Credits
 KnusBernd - Wire hitbox fix
+
 Cecko - Freeplay Invulnerability fix
+
