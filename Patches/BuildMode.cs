@@ -3,7 +3,6 @@ using UnityEngine;
 
 namespace BetterFreeplayPlugin.Patches
 {
-    // FIX 1: Keep hitboxes active
     [HarmonyPatch(typeof(Placeable), "EnablePlaced")]
     public static class KeepHitboxesDangerousPatch
     {
@@ -19,7 +18,6 @@ namespace BetterFreeplayPlugin.Patches
         }
     }
 
-    // FIX 2: Prevent the "Switch" event from forcing other players
     [HarmonyPatch(typeof(FreePlayControl), "handleEvent")]
     public static class PhaseIndependencePatch
     {
@@ -28,16 +26,12 @@ namespace BetterFreeplayPlugin.Patches
         {
             if (e.GetType().Name == "FreePlayPlayerSwitchEvent")
             {
-                // This allows the local player to switch, but by returning true 
-                // and letting the original run, we need to make sure 'tentativePhase' 
-                // doesn't trigger the host sync.
                 return true;
             }
             return true;
         }
     }
 
-    // FIX 3: Keep projectiles moving
     [HarmonyPatch(typeof(ActiveBlock), "set_Active")]
     public static class TrapPersistencePatch
     {
